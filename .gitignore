@@ -38,3 +38,8 @@ build/
 ### Mac OS ###
 .DS_Store
 /.idea/misc.xml
+/.idea/.gitignore
+/src/main/java/org/example/App.java
+/src/test/java/org/example/AppTest.java
+/.idea/encodings.xml
+/.idea/vcs.xml
