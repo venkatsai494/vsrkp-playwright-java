@@ -14,6 +14,7 @@ public class FirstScript {
         System.out.println("Page Title: " + p.title());
         p.type("//textarea[@aria-label='Search']", "Venkat Sai Parpelli");
         p.click("(//input[@name='btnK'])[last()]");
-
+        b.close();
+        p.close();
     }
 }
